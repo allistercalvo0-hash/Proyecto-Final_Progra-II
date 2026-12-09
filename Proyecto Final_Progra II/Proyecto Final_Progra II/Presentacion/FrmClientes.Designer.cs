@@ -155,12 +155,12 @@ namespace Proyecto_Final_Progra_II.Presentacion
             // 
             // btnGuardar
             // 
-            btnGuardar.BackColor = Color.Navy;
+            btnGuardar.BackColor = Color.FromArgb(0, 192, 0);
             btnGuardar.FlatAppearance.BorderColor = Color.White;
             btnGuardar.FlatAppearance.BorderSize = 2;
             btnGuardar.FlatStyle = FlatStyle.Flat;
             btnGuardar.Font = new Font("Segoe UI", 11F);
-            btnGuardar.ForeColor = Color.White;
+            btnGuardar.ForeColor = SystemColors.ButtonHighlight;
             btnGuardar.Location = new Point(686, 140);
             btnGuardar.Margin = new Padding(3, 4, 3, 4);
             btnGuardar.Name = "btnGuardar";
@@ -172,12 +172,12 @@ namespace Proyecto_Final_Progra_II.Presentacion
             // 
             // btnModificar
             // 
-            btnModificar.BackColor = Color.Navy;
+            btnModificar.BackColor = Color.FromArgb(0, 0, 64);
             btnModificar.FlatAppearance.BorderColor = Color.White;
             btnModificar.FlatAppearance.BorderSize = 2;
             btnModificar.FlatStyle = FlatStyle.Flat;
             btnModificar.Font = new Font("Segoe UI", 11F);
-            btnModificar.ForeColor = Color.White;
+            btnModificar.ForeColor = SystemColors.ButtonHighlight;
             btnModificar.Location = new Point(851, 140);
             btnModificar.Margin = new Padding(3, 4, 3, 4);
             btnModificar.Name = "btnModificar";
@@ -189,12 +189,12 @@ namespace Proyecto_Final_Progra_II.Presentacion
             // 
             // btnEliminar
             // 
-            btnEliminar.BackColor = Color.Navy;
+            btnEliminar.BackColor = Color.FromArgb(192, 57, 43);
             btnEliminar.FlatAppearance.BorderColor = Color.White;
             btnEliminar.FlatAppearance.BorderSize = 2;
             btnEliminar.FlatStyle = FlatStyle.Flat;
             btnEliminar.Font = new Font("Segoe UI", 11F);
-            btnEliminar.ForeColor = Color.White;
+            btnEliminar.ForeColor = SystemColors.ButtonHighlight;
             btnEliminar.Location = new Point(686, 220);
             btnEliminar.Margin = new Padding(3, 4, 3, 4);
             btnEliminar.Name = "btnEliminar";
@@ -206,12 +206,12 @@ namespace Proyecto_Final_Progra_II.Presentacion
             // 
             // btnLimpiar
             // 
-            btnLimpiar.BackColor = Color.Navy;
+            btnLimpiar.BackColor = Color.FromArgb(127, 140, 141);
             btnLimpiar.FlatAppearance.BorderColor = Color.White;
             btnLimpiar.FlatAppearance.BorderSize = 2;
             btnLimpiar.FlatStyle = FlatStyle.Flat;
             btnLimpiar.Font = new Font("Segoe UI", 11F);
-            btnLimpiar.ForeColor = Color.White;
+            btnLimpiar.ForeColor = SystemColors.ButtonHighlight;
             btnLimpiar.Location = new Point(851, 220);
             btnLimpiar.Margin = new Padding(3, 4, 3, 4);
             btnLimpiar.Name = "btnLimpiar";
@@ -223,12 +223,12 @@ namespace Proyecto_Final_Progra_II.Presentacion
             // 
             // btnBuscar
             // 
-            btnBuscar.BackColor = Color.Navy;
+            btnBuscar.BackColor = Color.FromArgb(0, 192, 0);
             btnBuscar.FlatAppearance.BorderColor = Color.White;
             btnBuscar.FlatAppearance.BorderSize = 2;
             btnBuscar.FlatStyle = FlatStyle.Flat;
             btnBuscar.Font = new Font("Segoe UI", 11F);
-            btnBuscar.ForeColor = Color.White;
+            btnBuscar.ForeColor = SystemColors.ButtonHighlight;
             btnBuscar.Location = new Point(606, 436);
             btnBuscar.Margin = new Padding(3, 4, 3, 4);
             btnBuscar.Name = "btnBuscar";
@@ -265,7 +265,7 @@ namespace Proyecto_Final_Progra_II.Presentacion
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.Navy;
+            BackColor = Color.Maroon;
             ClientSize = new Size(1143, 853);
             Controls.Add(lblTitulo);
             Controls.Add(lblCedula);

@@ -17,170 +17,203 @@ namespace Proyecto_Final_Progra_II.Presentacion
 
         private void InitializeComponent()
         {
-            this.lblTitulo = new System.Windows.Forms.Label();
-            this.lblCliente = new System.Windows.Forms.Label();
-            this.lblProducto = new System.Windows.Forms.Label();
-            this.lblCantidad = new System.Windows.Forms.Label();
-            this.lblTotal = new System.Windows.Forms.Label();
-
-            this.cmbClientes = new System.Windows.Forms.ComboBox();
-            this.cmbProductos = new System.Windows.Forms.ComboBox();
-            this.nudCantidad = new System.Windows.Forms.NumericUpDown();
-
-            this.btnAgregar = new System.Windows.Forms.Button();
-            this.btnQuitar = new System.Windows.Forms.Button();
-            this.btnRegistrar = new System.Windows.Forms.Button();
-            this.btnLimpiar = new System.Windows.Forms.Button();
-
-            this.dgvDetalle = new System.Windows.Forms.DataGridView();
-
-            ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvDetalle)).BeginInit();
-
-            this.SuspendLayout();
-
-            // Formulario
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(900, 620);
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Gestión de Ventas";
-            this.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.Name = "FrmVentas";
-
-            // Título
-            this.lblTitulo.AutoSize = true;
-            this.lblTitulo.Font = new System.Drawing.Font(
-                "Segoe UI", 20F, System.Drawing.FontStyle.Bold);
-            this.lblTitulo.Location = new System.Drawing.Point(330, 25);
-            this.lblTitulo.Text = "REGISTRO DE VENTAS";
-
-            // Cliente
-            this.lblCliente.AutoSize = true;
-            this.lblCliente.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblCliente.Location = new System.Drawing.Point(50, 100);
-            this.lblCliente.Text = "Seleccionar cliente:";
-
-            this.cmbClientes.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbClientes.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbClientes.Location = new System.Drawing.Point(50, 130);
-            this.cmbClientes.Size = new System.Drawing.Size(350, 28);
-            this.cmbClientes.Name = "cmbClientes";
-
-            // Producto
-            this.lblProducto.AutoSize = true;
-            this.lblProducto.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblProducto.Location = new System.Drawing.Point(50, 180);
-            this.lblProducto.Text = "Seleccionar producto:";
-
-            this.cmbProductos.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbProductos.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbProductos.Location = new System.Drawing.Point(50, 210);
-            this.cmbProductos.Size = new System.Drawing.Size(350, 28);
-            this.cmbProductos.Name = "cmbProductos";
-
-            // Cantidad
-            this.lblCantidad.AutoSize = true;
-            this.lblCantidad.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.lblCantidad.Location = new System.Drawing.Point(450, 180);
-            this.lblCantidad.Text = "Cantidad:";
-
-            this.nudCantidad.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.nudCantidad.Location = new System.Drawing.Point(450, 210);
-            this.nudCantidad.Size = new System.Drawing.Size(120, 26);
-            this.nudCantidad.Minimum = 1;
-            this.nudCantidad.Maximum = 10000;
-            this.nudCantidad.Value = 1;
-            this.nudCantidad.Name = "nudCantidad";
-
-            // Botón agregar
-            this.btnAgregar.BackColor = System.Drawing.Color.FromArgb(39, 174, 96);
-            this.btnAgregar.ForeColor = System.Drawing.Color.White;
-            this.btnAgregar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAgregar.Font = new System.Drawing.Font(
-                "Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this.btnAgregar.Location = new System.Drawing.Point(600, 205);
-            this.btnAgregar.Size = new System.Drawing.Size(120, 35);
-            this.btnAgregar.Text = "Agregar";
-            this.btnAgregar.Name = "btnAgregar";
-            this.btnAgregar.UseVisualStyleBackColor = false;
-
-            // Tabla de detalle
-            this.dgvDetalle.BackgroundColor = System.Drawing.Color.White;
-            this.dgvDetalle.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.dgvDetalle.ColumnHeadersHeightSizeMode =
-                System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvDetalle.Location = new System.Drawing.Point(50, 280);
-            this.dgvDetalle.Size = new System.Drawing.Size(800, 220);
-            this.dgvDetalle.Name = "dgvDetalle";
-            this.dgvDetalle.RowHeadersWidth = 51;
-            this.dgvDetalle.AllowUserToAddRows = false;
-            this.dgvDetalle.ReadOnly = true;
-
-            // Botón quitar
-            this.btnQuitar.BackColor = System.Drawing.Color.FromArgb(192, 57, 43);
-            this.btnQuitar.ForeColor = System.Drawing.Color.White;
-            this.btnQuitar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnQuitar.Font = new System.Drawing.Font(
-                "Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this.btnQuitar.Location = new System.Drawing.Point(50, 520);
-            this.btnQuitar.Size = new System.Drawing.Size(120, 38);
-            this.btnQuitar.Text = "Quitar producto";
-            this.btnQuitar.Name = "btnQuitar";
-            this.btnQuitar.UseVisualStyleBackColor = false;
-
-            // Total
-            this.lblTotal.AutoSize = true;
-            this.lblTotal.Font = new System.Drawing.Font(
-                "Segoe UI", 15F, System.Drawing.FontStyle.Bold);
-            this.lblTotal.Location = new System.Drawing.Point(570, 520);
-            this.lblTotal.Text = "Total: ₡0.00";
-            this.lblTotal.Name = "lblTotal";
-
-            // Botón limpiar
-            this.btnLimpiar.BackColor = System.Drawing.Color.FromArgb(127, 140, 141);
-            this.btnLimpiar.ForeColor = System.Drawing.Color.White;
-            this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpiar.Font = new System.Drawing.Font(
-                "Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this.btnLimpiar.Location = new System.Drawing.Point(400, 570);
-            this.btnLimpiar.Size = new System.Drawing.Size(130, 38);
-            this.btnLimpiar.Text = "Limpiar";
-            this.btnLimpiar.Name = "btnLimpiar";
-            this.btnLimpiar.UseVisualStyleBackColor = false;
-
-            // Botón registrar
-            this.btnRegistrar.BackColor = System.Drawing.Color.FromArgb(41, 128, 185);
-            this.btnRegistrar.ForeColor = System.Drawing.Color.White;
-            this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRegistrar.Font = new System.Drawing.Font(
-                "Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this.btnRegistrar.Location = new System.Drawing.Point(550, 570);
-            this.btnRegistrar.Size = new System.Drawing.Size(150, 38);
-            this.btnRegistrar.Text = "Registrar venta";
-            this.btnRegistrar.Name = "btnRegistrar";
-            this.btnRegistrar.UseVisualStyleBackColor = false;
-
-            // Agregar controles al formulario
-            this.Controls.Add(this.lblTitulo);
-            this.Controls.Add(this.lblCliente);
-            this.Controls.Add(this.cmbClientes);
-            this.Controls.Add(this.lblProducto);
-            this.Controls.Add(this.cmbProductos);
-            this.Controls.Add(this.lblCantidad);
-            this.Controls.Add(this.nudCantidad);
-            this.Controls.Add(this.btnAgregar);
-            this.Controls.Add(this.dgvDetalle);
-            this.Controls.Add(this.btnQuitar);
-            this.Controls.Add(this.lblTotal);
-            this.Controls.Add(this.btnLimpiar);
-            this.Controls.Add(this.btnRegistrar);
-
-            ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvDetalle)).EndInit();
-
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            lblTitulo = new Label();
+            lblCliente = new Label();
+            lblProducto = new Label();
+            lblCantidad = new Label();
+            lblTotal = new Label();
+            cmbClientes = new ComboBox();
+            cmbProductos = new ComboBox();
+            nudCantidad = new NumericUpDown();
+            btnAgregar = new Button();
+            btnQuitar = new Button();
+            btnRegistrar = new Button();
+            btnLimpiar = new Button();
+            dgvDetalle = new DataGridView();
+            ((System.ComponentModel.ISupportInitialize)nudCantidad).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvDetalle).BeginInit();
+            SuspendLayout();
+            // 
+            // lblTitulo
+            // 
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI", 20F, FontStyle.Bold);
+            lblTitulo.Location = new Point(330, 31);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(372, 46);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "REGISTRO DE VENTAS";
+            // 
+            // lblCliente
+            // 
+            lblCliente.AutoSize = true;
+            lblCliente.Font = new Font("Segoe UI", 10F);
+            lblCliente.Location = new Point(50, 125);
+            lblCliente.Name = "lblCliente";
+            lblCliente.Size = new Size(155, 23);
+            lblCliente.TabIndex = 1;
+            lblCliente.Text = "Seleccionar cliente:";
+            // 
+            // lblProducto
+            // 
+            lblProducto.AutoSize = true;
+            lblProducto.Font = new Font("Segoe UI", 10F);
+            lblProducto.Location = new Point(50, 225);
+            lblProducto.Name = "lblProducto";
+            lblProducto.Size = new Size(175, 23);
+            lblProducto.TabIndex = 3;
+            lblProducto.Text = "Seleccionar producto:";
+            // 
+            // lblCantidad
+            // 
+            lblCantidad.AutoSize = true;
+            lblCantidad.Font = new Font("Segoe UI", 10F);
+            lblCantidad.Location = new Point(450, 225);
+            lblCantidad.Name = "lblCantidad";
+            lblCantidad.Size = new Size(83, 23);
+            lblCantidad.TabIndex = 5;
+            lblCantidad.Text = "Cantidad:";
+            // 
+            // lblTotal
+            // 
+            lblTotal.AutoSize = true;
+            lblTotal.Font = new Font("Segoe UI", 15F, FontStyle.Bold);
+            lblTotal.Location = new Point(570, 650);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(149, 35);
+            lblTotal.TabIndex = 10;
+            lblTotal.Text = "Total: ₡0.00";
+            // 
+            // cmbClientes
+            // 
+            cmbClientes.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbClientes.Font = new Font("Segoe UI", 10F);
+            cmbClientes.Location = new Point(50, 162);
+            cmbClientes.Margin = new Padding(3, 4, 3, 4);
+            cmbClientes.Name = "cmbClientes";
+            cmbClientes.Size = new Size(350, 31);
+            cmbClientes.TabIndex = 2;
+            // 
+            // cmbProductos
+            // 
+            cmbProductos.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbProductos.Font = new Font("Segoe UI", 10F);
+            cmbProductos.Location = new Point(50, 262);
+            cmbProductos.Margin = new Padding(3, 4, 3, 4);
+            cmbProductos.Name = "cmbProductos";
+            cmbProductos.Size = new Size(350, 31);
+            cmbProductos.TabIndex = 4;
+            // 
+            // nudCantidad
+            // 
+            nudCantidad.Font = new Font("Segoe UI", 10F);
+            nudCantidad.Location = new Point(450, 262);
+            nudCantidad.Margin = new Padding(3, 4, 3, 4);
+            nudCantidad.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudCantidad.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudCantidad.Name = "nudCantidad";
+            nudCantidad.Size = new Size(120, 30);
+            nudCantidad.TabIndex = 6;
+            nudCantidad.Value = new decimal(new int[] { 1, 0, 0, 0 });
+            // 
+            // btnAgregar
+            // 
+            btnAgregar.BackColor = Color.FromArgb(0, 192, 0);
+            btnAgregar.FlatStyle = FlatStyle.Flat;
+            btnAgregar.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnAgregar.ForeColor = Color.White;
+            btnAgregar.Location = new Point(600, 256);
+            btnAgregar.Margin = new Padding(3, 4, 3, 4);
+            btnAgregar.Name = "btnAgregar";
+            btnAgregar.Size = new Size(120, 44);
+            btnAgregar.TabIndex = 7;
+            btnAgregar.Text = "Agregar";
+            btnAgregar.UseVisualStyleBackColor = false;
+            // 
+            // btnQuitar
+            // 
+            btnQuitar.BackColor = Color.FromArgb(192, 57, 43);
+            btnQuitar.FlatStyle = FlatStyle.Flat;
+            btnQuitar.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnQuitar.ForeColor = Color.White;
+            btnQuitar.Location = new Point(50, 650);
+            btnQuitar.Margin = new Padding(3, 4, 3, 4);
+            btnQuitar.Name = "btnQuitar";
+            btnQuitar.Size = new Size(120, 48);
+            btnQuitar.TabIndex = 9;
+            btnQuitar.Text = "Quitar producto";
+            btnQuitar.UseVisualStyleBackColor = false;
+            // 
+            // btnRegistrar
+            // 
+            btnRegistrar.BackColor = Color.FromArgb(41, 128, 185);
+            btnRegistrar.FlatStyle = FlatStyle.Flat;
+            btnRegistrar.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnRegistrar.ForeColor = Color.White;
+            btnRegistrar.Location = new Point(550, 712);
+            btnRegistrar.Margin = new Padding(3, 4, 3, 4);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(150, 48);
+            btnRegistrar.TabIndex = 12;
+            btnRegistrar.Text = "Registrar venta";
+            btnRegistrar.UseVisualStyleBackColor = false;
+            // 
+            // btnLimpiar
+            // 
+            btnLimpiar.BackColor = Color.FromArgb(127, 140, 141);
+            btnLimpiar.FlatStyle = FlatStyle.Flat;
+            btnLimpiar.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnLimpiar.ForeColor = Color.White;
+            btnLimpiar.Location = new Point(400, 712);
+            btnLimpiar.Margin = new Padding(3, 4, 3, 4);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(130, 48);
+            btnLimpiar.TabIndex = 11;
+            btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = false;
+            // 
+            // dgvDetalle
+            // 
+            dgvDetalle.AllowUserToAddRows = false;
+            dgvDetalle.BackgroundColor = Color.White;
+            dgvDetalle.BorderStyle = BorderStyle.Fixed3D;
+            dgvDetalle.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvDetalle.Location = new Point(50, 350);
+            dgvDetalle.Margin = new Padding(3, 4, 3, 4);
+            dgvDetalle.Name = "dgvDetalle";
+            dgvDetalle.ReadOnly = true;
+            dgvDetalle.RowHeadersWidth = 51;
+            dgvDetalle.Size = new Size(800, 275);
+            dgvDetalle.TabIndex = 8;
+            // 
+            // FrmVentas
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Maroon;
+            ClientSize = new Size(900, 775);
+            Controls.Add(lblTitulo);
+            Controls.Add(lblCliente);
+            Controls.Add(cmbClientes);
+            Controls.Add(lblProducto);
+            Controls.Add(cmbProductos);
+            Controls.Add(lblCantidad);
+            Controls.Add(nudCantidad);
+            Controls.Add(btnAgregar);
+            Controls.Add(dgvDetalle);
+            Controls.Add(btnQuitar);
+            Controls.Add(lblTotal);
+            Controls.Add(btnLimpiar);
+            Controls.Add(btnRegistrar);
+            ForeColor = SystemColors.ButtonHighlight;
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "FrmVentas";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Gestión de Ventas";
+            ((System.ComponentModel.ISupportInitialize)nudCantidad).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvDetalle).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         private System.Windows.Forms.Label lblTitulo;

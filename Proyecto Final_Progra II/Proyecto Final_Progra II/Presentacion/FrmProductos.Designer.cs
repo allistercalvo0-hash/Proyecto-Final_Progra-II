@@ -106,39 +106,47 @@ namespace GestionProductosVentas
             // 
             // btnGuardar
             // 
+            btnGuardar.BackColor = Color.FromArgb(0, 192, 0);
             btnGuardar.Location = new Point(410, 125);
             btnGuardar.Margin = new Padding(3, 4, 3, 4);
             btnGuardar.Name = "btnGuardar";
             btnGuardar.Size = new Size(110, 44);
             btnGuardar.TabIndex = 6;
             btnGuardar.Text = "Guardar";
+            btnGuardar.UseVisualStyleBackColor = false;
             // 
             // btnModificar
             // 
+            btnModificar.BackColor = Color.FromArgb(0, 0, 64);
             btnModificar.Location = new Point(530, 125);
             btnModificar.Margin = new Padding(3, 4, 3, 4);
             btnModificar.Name = "btnModificar";
             btnModificar.Size = new Size(110, 44);
             btnModificar.TabIndex = 7;
             btnModificar.Text = "Modificar";
+            btnModificar.UseVisualStyleBackColor = false;
             // 
             // btnEliminar
             // 
+            btnEliminar.BackColor = Color.FromArgb(192, 57, 43);
             btnEliminar.Location = new Point(650, 125);
             btnEliminar.Margin = new Padding(3, 4, 3, 4);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(110, 44);
             btnEliminar.TabIndex = 8;
             btnEliminar.Text = "Eliminar";
+            btnEliminar.UseVisualStyleBackColor = false;
             // 
             // btnLimpiar
             // 
+            btnLimpiar.BackColor = Color.FromArgb(127, 140, 141);
             btnLimpiar.Location = new Point(770, 125);
             btnLimpiar.Margin = new Padding(3, 4, 3, 4);
             btnLimpiar.Name = "btnLimpiar";
             btnLimpiar.Size = new Size(110, 44);
             btnLimpiar.TabIndex = 9;
             btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = false;
             // 
             // txtBuscar
             // 
@@ -151,12 +159,15 @@ namespace GestionProductosVentas
             // 
             // btnBuscar
             // 
+            btnBuscar.BackColor = Color.FromArgb(0, 192, 0);
+            btnBuscar.ForeColor = SystemColors.ButtonHighlight;
             btnBuscar.Location = new Point(680, 206);
             btnBuscar.Margin = new Padding(3, 4, 3, 4);
             btnBuscar.Name = "btnBuscar";
             btnBuscar.Size = new Size(100, 44);
             btnBuscar.TabIndex = 11;
             btnBuscar.Text = "Buscar";
+            btnBuscar.UseVisualStyleBackColor = false;
             // 
             // dgvProductos
             // 
@@ -181,7 +192,7 @@ namespace GestionProductosVentas
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.Navy;
+            BackColor = Color.Maroon;
             ClientSize = new Size(992, 750);
             Controls.Add(lblTitulo);
             Controls.Add(txtCodigo);
