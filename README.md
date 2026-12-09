@@ -164,6 +164,6 @@ El estudiante es responsable de todo el código y la documentación entregados.
 
 Este proyecto fue desarrollado con fines académicos para el curso ISB-13 Programación II de la Universidad Internacional San Isidro Labrador (UISIL).
 
-Enlace defensa proyecto: https://youtu.be/7pg9451tZxI
+Enlace defensa proyecto: https://youtu.be/fVV-K5ZgQ1w
 
 **Autor:** Allister Sail Barrantes Calvo.
